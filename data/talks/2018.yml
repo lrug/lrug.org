@@ -1,0 +1,593 @@
+---
+february:
+  the-human-cost-of-messy-code:
+    title: "The Human Cost of Messy Code"
+    description: |-
+      What are the real costs behind a messy codebase? It’s not just about being
+      harder to change and annoying to work with. There are human costs to these
+      decisions we make every day that have implications beyond the codebase.
+    speaker:
+      name: Adrian Booth
+      url: https://twitter.com/Adrian1707
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11447-the-human-cost-of-messy-code
+        title: 'Skills Matter : London Ruby User Group : The Human Cost of Messy Code'
+  search-relevancy:
+    title: "Search Relevancy"
+    description: |-
+      A quick introduction to search result relevancy featuring GOV.UK.
+    speaker:
+      name: Rosa Fox
+      url: https://twitter.com/rosaemerald
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11448-search-relevancy
+        title: 'Skills Matter : London Ruby User Group : Search Relevancy'
+  why-symbol-to-proc-works-and-more:
+    title: "_why Symbol#to_proc works and more"
+    description: |-
+      How `Symbol#to_proc` found its way into Ruby core, who put it there, ways it
+      can be extended, and a crude drawing of a fish.
+    speaker:
+      name: Simon George
+      url: https://twitter.com/sfcgim
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11456-_why-symbol-to_proc-works-and-more
+        title: 'Skills Matter : London Ruby User Group : _why Symbol#to_proc works and
+          more'
+  introduction-to-active-storage:
+    title: "Introduction to Active Storage"
+    description: |-
+      A brief introduction to Active Storage, a new library for cloud attachments
+      in Rails applications. How to install Active Storage and integrate it with
+      cloud services like Amazon S3. Comparison to the existing file upload
+      solutions.
+    speaker:
+      name: Dan Kim
+      url: https://twitter.com/dankimio
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11458-introduction-to-active-storage
+        title: 'Skills Matter : London Ruby User Group : Introduction to Active Storage'
+  things-i-wish-id-known-about-ruby-gems:
+    title: "Things I wish I'd known about Ruby Gems"
+    description: |-
+      I want to give a talk that discusses a handful of topics related to rubygems,
+      that might be interesting for devs who haven't published a gem before or don't
+      know how they work. I'd like to discuss what a gem really is, how gem loading
+      works, how to debug errors coming from a gem you're using and how to make your
+      own gem.
+    speaker:
+      name: Iain Beeston
+      url: https://twitter.com/iainbeeston
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11470-things-i-wish-i-d-known-about-ruby-gems
+        title: 'Skills Matter : London Ruby User Group : Things I wish I''d known about
+          Ruby Gems'
+  increase-your-quality-of-life-an-rspec-primer:
+    title: "Increase your quality of life: An RSpec primer"
+    description: |-
+      If you can’t be arsed to read a book about RSpec, this talk is for you. I’m
+      here to offer you a short but sweet look into Rspec and what it can do. It’s
+      a list of nice to knows, but did you actually know them? Based on [“Effective
+      testing with Rspec 3” by Myron Marston and Ian
+      Dees](https://pragprog.com/book/rspec3/effective-testing-with-rspec-3)
+    speaker:
+      name: Elena Tănăsoiu
+      url: https://twitter.com/elenatanasoiu
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11471-increase-your-quality-of-life-an-rspec-primer
+        title: 'Skills Matter : London Ruby User Group : Increase Your Quality of Life:
+          An RSpec Primer'
+  git-commit-signing-code-we-can-trust:
+    title: "Git commit signing: Code we can trust?"
+    description: |-
+      When we install software on our computers we have to trust the package
+      maintainers that it's secure.
+
+      If someone slips a hack into homebrew all of our machines could become
+      vulnerable.
+
+      But what about our own code?
+      * When we deploy to production, how do we know we can trust it?
+      * What if someone pushes a hack to our github?
+      * Will CI still push it to production?
+
+      It turns out Git has a cool feature that can help us trust the code we
+      deploy. We'll discuss Git Commit Signing, how it can help us, and what
+      downsides it may have.
+    speaker:
+      name: Matthew Rudy Jacobs
+      url: https://twitter.com/matthewrudy
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11472-git-commit-signing-code-we-can-trust
+        title: 'Skills Matter : London Ruby User Group : Git commit signing: Code we can
+          trust?'
+march:
+  web-architecture-choices-ruby:
+    title: Web Architecture choices & Ruby
+    description: |-
+      I'll try to talk about most popular web application architecture choices
+      (monolith, micro-service, serverless and their variations) from the
+      perspective of a Ruby developer. When is good to use one over the other and
+      philosophies behind them.
+    speaker:
+      name: Tomas Valent
+      url: https://twitter.com/equivalent8
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11594-lrug-march
+        title: 'Skills Matter : London Ruby User Group : Web Architecture choices &
+          Ruby'
+  strong-opinions-loosely-held:
+    title: Strong opinions, loosely held
+    description: |-
+      Strong opinions and principles are a great thing to have. In this talk I'll
+      share some of my principles, and show how they've helped me grow teams and
+      build more robust software, with a special focus on managing larger Rails
+      applications.
+    speaker:
+      name: Alex Heeton
+      url: https://twitter.com/alexheeton
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11595-strong-opinions-loosely-held
+        title: 'Skills Matter : London Ruby User Group : Strong opinions, loosely held'
+  make-responsive-emails-super-duper-easily-with-mjml:
+    title: Make responsive emails super-duper easily with MJML
+    description: |-
+      If you're like me, you hate making HTML emails that work across email apps
+      and devices. In this lightning talk I'm going to introduce you to MJML - a
+      markup language that takes a lot of pain out of making responsive emails. You
+      can find more information at http://mjml.io.
+    speaker:
+      name: Chris O’Sullivan
+      url: https://twitter.com/thechrisoshow
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11596-make-responsive-emails-super-duper-easily-with-mjml
+        title: 'Skills Matter : London Ruby User Group : Make responsive emails super-duper
+          easily with MJML'
+april:
+  youre-doing-documentation-wrong-and-so-am-i:
+    title: You’re doing documentation wrong (and so am I)
+    description: |-
+      As developers, we’re always asked to write more documentation. Some of us
+      even do it without being asked. But look around the web and you’ll see
+      countless gems, applications and source code examples whose documentation
+      is either missing or makes no sense. How can we make little changes to the
+      way we think about documentation to make things better?
+    speaker:
+      name: Scott Matthewman
+      url: https://twitter.com/scottm
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11695-you-re-doing-documentation-wrong-and-so-am-i
+        title: 'Skills Matter : London Ruby User Group : You’re doing documentation
+          wrong (and so am I)'
+  sliding-puzzles:
+    title: Sliding Puzzles
+    description: |-
+      Did you ever play with one of those cheap plastic-y tile puzzles as a
+      child? Let's try to solve them with Ruby and use that as an excuse to talk
+      about combinatorics, complexity theory and proof.
+    speaker:
+      name: Chris Patuzzo
+      url: https://twitter.com/chrispatuzzo
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11694-london-ruby-user-group-april
+        title: 'Skills Matter : London Ruby User Group : Sliding Puzzles'
+  scaling-millions-of-jobs-with-enumerators:
+    title: Scaling millions of jobs with Enumerators
+    description: |-
+      Enumerator is a pattern that not too many developers are often exposed to,
+      despite the fact that it comes with Ruby and is leveraged in many libraries
+      that we use every day (Rails). Join the talk to learn how we’ve used
+      Enumerators to scale millions of background jobs at Shopify and how it
+      influenced the way developers think when writing resilient code.
+    speaker:
+      name: Kir Shatrov
+      url: https://twitter.com/kirshatrov
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11829-scaling-millions-of-jobs-with-enumerators
+        title: 'Skills Matter : London Ruby User Group : Scaling Millions of Jobs with
+          Enumerators'
+may:
+  software-development-a-view-from-the-boardroom:
+    title: "Software Development – a view from the Boardroom"
+    speaker:
+      name: Alan Buxton
+      url: https://twitter.com/alanbuxton
+    description: |-
+      Chances are you are building software for a business to use or sell, or both.
+      It’s likely that there is a board of directors involved making decisions that
+      affect you and your software. This talk aims to give you a personal insight
+      into what it’s like to be a CTO on a startup’s board in the hope that it
+      gives you another perspective on ‘the business’ and helps you become a more
+      rounded developer.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11969-software-development-a-view-from-the-boardroom
+        title: 'Skills Matter : London Ruby User Group : Software Development – a view
+          from the Boardroom'
+  an-introduction-to-event-sourcing:
+    title: "An Introduction to Event Sourcing"
+    speaker:
+      name: Alfredo Motta
+      url: https://twitter.com/mottalrd
+    description: |-
+      [Event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) is a recently
+      developed design pattern to build applications that are domain centric and easy to
+      extend. The pattern is based on the usage of a persistent event log which
+      substitutes the more classical relational database model for Rails applications.
+      Such event log can then be used for extending your application in all sort of
+      creative ways. For example, by synchronizing data between your microservices,
+      trigger side effects without cluttering your models or controllers, or build data
+      views optimized for your query needs. In this talk, I'll present the basic ideas,
+      some of the tradeoffs and challenges you might find and how you could start
+      experimenting with it.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11903-an-introduction-to-event-sourcing
+        title: 'Skills Matter : London Ruby User Group : An Introduction to Event Sourcing'
+  on-writing-code:
+    title: "On Writing <%= code %>"
+    speaker:
+      name: Elliot Hilaire
+      url: https://twitter.com/elliotthilaire
+    description: |-
+      Writing code in high-level programming languages began in the 1950s. In contrast,
+      writing goes back more than 5000 years. So, what can we learn from people who
+      study writing? This talk explores concepts from three books about writing and
+      applies them to coding.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/11902-lrug-may
+        title: 'Skills Matter : London Ruby User Group : On writing <%= code %>'
+june:
+  how-to-grow-a-small-development-team:
+    title: "How to grow a small development team"
+    speaker:
+      name: Najaf Ali
+      url: https://twitter.com/alinajaf
+    description: |-
+      This talk is about how we grew the team at Happy Bear Software. In this talk
+      I'll discuss:
+
+      * How working at a given company fits into a developer's career
+      * Finding candidates
+      * Selection
+      * On-boarding
+      * Retention
+      * What to do when people leave your team
+
+      Much of how we hire is specific to our business and our goals, but there will
+      hopefully be two or three techniques, practices, or principles that you can
+      apply to your hiring process.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12118-lrug-june
+        title: 'Skills Matter : London Ruby User Group : How to Grow a Small Development
+          Team'
+  breaking-into-computers-over-the-internet:
+    title: "Breaking into computers over the Internet"
+    speaker:
+      name: David Somers
+      url: https://twitter.com/jalada
+    custom_intro: wants to tell us how to protect the software you build
+    description: |-
+      I’ll start by talking briefly about the protocols computers use to
+      communicate. Then I'll discuss how they can be abused by demoing some of the
+      tools and techniques security professionals (and hackers) use to scan and
+      infiltrate servers. If the demo gods are on my side, I’ll break in to a
+      vulnerable system or two to show you how easy it is for people to exploit
+      known vulnerabilities in software you, as a software developer, may be
+      responsible for keeping up to date. Then finally I'll cover some ways to
+      protect the software you write from those types of attacks.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12119-breaking-into-computers-over-the-internet
+        title: 'Skills Matter : London Ruby User Group : Breaking into Computers Over
+          the Internet'
+july:
+  write-better-tests-with-property-based-testing:
+    title: "Write better tests with property based testing"
+    speaker:
+      name: Suzanne Hamilton
+      url: https://twitter.com/suzyhamilton
+    description: |-
+      We write automated tests to give us confidence in our code, but bugs still
+      fall between the cracks. In this talk I'll show you how to apply the
+      techniques of property-based testing to use randomly-generated data to drive
+      out more bugs with fewer tests. I'll demonstrate these techniques using the
+      new Hypothesis for Ruby library which is based on the popular Hypothesis
+      Python library.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12365-lrug-july
+        title: 'Skills Matter : London Ruby User Group : Write Better Tests With Property
+          Based Testing'
+  css-shapes-upgrade-your-page-layouts:
+    title: "CSS Shapes: upgrade your page layouts"
+    speaker:
+      name: Nicky Thompson
+      url: https://twitter.com/knotnicky
+    description: |-
+      Web design is getting boring. We're not learning enough from our history, and
+      so we're doomed to repeat our mistakes. You won't get your message across
+      effectively if your website looks like all the other websites out there.
+
+      This talk will cover some of that history in an attempt to help us all learn
+      from it. You'll also learn some cool new ways CSS can help you stand out,
+      after which you will be armed with practical help to use these techniques,
+      the knowledge of when to use them (and when not to), and arguments to help
+      convince your colleagues of your great new ideas.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12366-css-shapes-upgrade-your-page-layouts
+        title: 'Skills Matter : London Ruby User Group : CSS Shapes: Upgrade Your Page
+          Layouts'
+  as-you-like-it-if-shakespeare-had-written-functions-as-a-service:
+    title: "As You Like It - if Shakespeare had written Functions as a Service"
+    speaker:
+      name: Ewan Slater
+      url: https://twitter.com/ewanslater
+    description: |-
+      In this talk I'll be covering:
+
+      * What is FaaS
+      * The Fn project - an open source agnostic FaaS platform
+      * The Ruby FDK (Function Development Kit)
+      * With a bit of inspiration from William Shakespeare.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12367-as-you-like-it-if-shakespeare-had-written-functions-as-a-service
+        title: 'Skills Matter : London Ruby User Group : As You Like It - If Shakespeare
+          Had Written Functions as a Service'
+august:
+  the-fast-and-the-furriest-performance-refactoring-with-bunnies:
+    title: "The Fast and The Furriest - Performance refactoring with bunnies"
+    speaker:
+      name: Sroop Sunar
+      url: https://twitter.com/sroopsunar
+    description: |-
+      I’ve been a developer for several years and throughout my career I’ve learned
+      how to write clean, well-tested code. I’ve also discovered that sometimes
+      writing the most beautiful poetic code can be horrendously slow when working
+      with lots of data. What I really want is fast code. I know the topic of performance
+      can seem intimidating at first - don’t worry I am by no means an expert in
+      performance either! My talk isn't about compiler optimisation, multithreading,
+      profilers, buffer management or cyclomatic complexity. In fact, what I’ve found
+      is that optimising code doesn’t need to be more complicated than good old fashioned
+      refactoring. Using a real problem that I encountered, my talk will take you through
+      how I made slow code fast. Oh, and bunnies. Lots and lots of bunnies.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12468-lrug-london-ruby-user-group
+        title: 'Skills Matter : London Ruby User Group : The Fast and The Furriest - Performance
+          refactoring with bunnies'
+  data-driven-dependency-management:
+    title: "Data-driven dependency management"
+    speaker:
+      name: Grey Baker
+      url: https://twitter.com/greybaker
+    description: |-
+      How buggy / insecure are new gem releases? Analysis of 10 years of Rubysec data
+      and 50,000 dependency updates PRs.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12658-data-driven-dependency-management
+        title: 'Skills Matter : London Ruby User Group : Data-Driven Dependency Management'
+  logic-programming-with-ruby-and-z3:
+    title: "Logic Programming with Ruby and Z3"
+    speaker:
+      name: Tomasz Wegrzanowski
+      url: https://twitter.com/t_a_w
+    description: |-
+      A lot of real problems can be described by a collection of mathematical equations.
+      From sudoku to dependency resolution to verifying correctness of processors and
+      cryptographic protocols. [Z3](https://github.com/taw/z3) is a very powerful solver
+      for such problems, and an elegant Ruby DSL is a great interface to it.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12660-logic-programming-with-ruby-and-z3
+        title: 'Skills Matter : London Ruby User Group : Logic Programming with Ruby and
+          Z3'
+september:
+  how-to-scrape-dynamic-web-pages-using-ruby:
+    title: "How to scrape dynamic web pages using Ruby"
+    speaker:
+      name: Piotr Jaworski
+      url: https://skillsmatter.com/legacy_profile/piotr-jaworski
+    description: |-
+      In the talk, I'll show to scrape dynamic web pages - how to deal with a content
+      which is loaded async and how to write a scraper which is able to do everything
+      in the background processor.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12799-how-to-spend-more-time-writing-features-and-less-time-managing-servers-thanks-to-the-modern-cloud
+        title: 'Skills Matter : London Ruby User Group : How to spend more time writing
+          features and less time managing servers thanks to the modern cloud'
+  how-to-spend-more-time-writing-features-and-less-time-managing-servers-thanks-to-the-modern-cloud:
+    title: "How to spend more time writing features and less time managing servers thanks to
+      the modern cloud"
+    speaker:
+      name: Asfand Yar Qazi
+      url: https://twitter.com/PaaSfand
+    description: |-
+      The cloud has evolved from just a few services like virtual machines to
+      offering so much more. Asfand will discuss how these amazing new services can
+      be used to support and enhance web apps written in frameworks like Rails,
+      allowing us to reap the benefits of the modern cloud while delegating lots of
+      laborious infrastructure management away to the cloud providers themselves.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12800-how-to-scrape-dynamic-web-pages-using-ruby
+        title: 'Skills Matter : London Ruby User Group : How to scrape dynamic web pages
+          using Ruby'
+  tune-up-your-system-with-materialized-views:
+    title: "Tune up your system with Materialized Views"
+    speaker:
+      name: Joaquim Adráz
+      url: https://twitter.com/joaquimadraz
+    description: |-
+      Complex SQL queries are inevitable when building a system. However getting
+      results from a complex SQL query doesn’t need to be a slow process and in
+      this talk I’ll show you how you can speed it up using Materialized Views.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12798-tune-up-your-system-with-materialized-view
+        title: 'Skills Matter : London Ruby User Group : Tune up your system with Materialized
+          Views'
+october:
+  unicode-spaß:
+    title: "Unicode Spaß"
+    speaker:
+      name: Leif Gensert
+      url: https://twitter.com/leifg
+    description: |-
+      How do programming languages deal with the rules of languages? And what
+      happens if these rules change?
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12957-unicode-spass
+        title: 'Skills Matter : London Ruby User Group : Unicode Spaß'
+  hubbadddo:
+    title: "hubbaDDDo"
+    speaker:
+      name: Stanisław Klajn
+      url: https://skillsmatter.com/members/broisatse
+    description: |-
+      Hubbado is an online, community-driven job marketplace. We'd like to
+      share how we explore our domain of job-matching and use the resulting
+      domain knowledge to improve our system design. We will also cover some
+      techniques of extracting domain logic within existing Rails application
+      using Trailblazer and service objects as well as some patterns we are
+      trying out to reduce coupling in relatively large application like CQRS
+      with Event Sourcing.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12958-hubbadddo
+        title: 'Skills Matter : London Ruby User Group : hubbaDDDo'
+  interface-incantations:
+    title: "Interface incantations"
+    speaker:
+      name: Jo Pearce
+      url: https://twitter.com/jdpearce
+    description: |-
+      According to the witches of Terry Pratchett’s Discworld, most magic is
+      simply headology. This talk will mix literary references and outline the
+      headology of interface design, from basic charms and illusions that fool
+      and entice us to the unforgivable curses that can shape our thinking and
+      behaviour.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/12960-interface-incantations
+        title: 'Skills Matter : London Ruby User Group : Interface incantations'
+november:
+  open-banking-from-scraping-to-apis:
+    title: "Open Banking - From Scraping to APIs"
+    speaker:
+      name: Toby Pinder
+      url: https://twitter.com/tobypinder
+    description: |-
+      Banking is changing, and so is the way we interact with financial
+      services. In this talk we’ll be touching on what Open Banking is and why
+      it’s interesting to software developers. Then we'll launch ourselves into
+      some of the APIs from a rubyist perspective and the real world
+      experiences and challenges of working in a complex ecosystem that
+      contains both established banking institutions and fintech startups.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13036-open-banking-from-scraping-to-apis
+        title: 'Skills Matter : London Ruby User Group : Open Banking - From Scraping
+          to APIs'
+  automate-your-home-with-ruby:
+    title: "Ruby HomeKit"
+    speaker:
+      name: Karl Entwistle
+      url: https://twitter.com/karlentwistle
+    description: |-
+      A lightning talk about how I implemented [the HomeKit Accessory Protocol
+      in Ruby](https://github.com/karlentwistle/ruby_home). A set of protocols
+      and libraries to access devices for home automation on iOS.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13037-automate-your-home-with-ruby
+        title: 'Skills Matter : London Ruby User Group : Automate Your Home with Ruby'
+  most-valuable-employee-traits-from-a-business-owner-perspective:
+    title: "Most valuable employee traits from a business owner perspective"
+    speaker:
+      name: Piotr Nowak
+      url: https://twitter.com/nowakpiotrek
+    description: |-
+      What comes to mind when thinking about tech employee position and
+      progression? What are the most valuable traits from the perspective of
+      business itself as well as personal development at the current position as
+      well as for the future ones? This talk will give insight on the business
+      side of the employer-employee relationship.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13145-most-valuable-employee-traits-from-a-business-owner-perspective
+        title: 'Skills Matter : London Ruby User Group :  Most Valuable Employee Traits
+          from a Business Owner Perspective'
+december:
+  the-case-of-the-missing-method-a-ruby-mystery-story:
+    title: "The Case of the Missing Method — A Ruby Mystery Story"
+    speaker:
+      name: Nadia Odunayo
+      url: https://twitter.com/nodunayo
+    description: |-
+      Business is slow for Ruby Private Investigator, Deirdre Bug. She’s
+      on the verge of switching industry when she gets a call from an
+      anxious young man. "Some class methods have gone missing," he tells
+      her breathlessly. "I need your help."
+
+      Deirdre takes the case and begins exploring Ruby objects behind the
+      scenes. Though she thinks she's on familiar ground — Ruby's object
+      model, method lookup — she's about to discover that she really has no
+      clue.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13199-the-case-of-the-missing-method-a-ruby-mystery-story
+        title: 'Skills Matter : London Ruby User Group : The Case of the Missing Method
+          — A Ruby Mystery Story'
+  the-problem-with-compiling-ruby:
+    title: "The problem with compiling Ruby"
+    speaker:
+      name: Vidar Hokstad
+      url: https://twitter.com/vhokstad
+    description: |-
+      To get maximum performance out of a language, compilation is key, and
+      people have been trying to compile Ruby for a long time, ranging from
+      jRuby and Truffle Ruby to the experimental method JIT in Ruby 2.6. But
+      Ruby is a very challenging language to compile efficiently. The talk will
+      explore some of the reasons based on what I've learned while working on
+      my own Ruby compiler as described in my series of blog posts at
+      http://hokstad.com/compiler
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13208-the-problem-with-compiling-ruby
+        title: 'Skills Matter : London Ruby User Group : The Problem with Compiling Ruby'
+  pro-capybara-herding-feature-testing-tips:
+    title: "Pro Capybara Herding: Feature Testing Tips"
+    speaker:
+      name: Oli Peate
+      url: https://twitter.com/olipeate
+    description: |-
+      How do I debug JavaScript during a test? And how about emulating mobile
+      devices? More importantly how do I mute this video I need to test?! Learn
+      about these topics and more in this lightning talk about testing with
+      Capybara & Chrome
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13201-pro-capybara-herding-feature-testing-tips
+        title: 'Skills Matter : London Ruby User Group : Pro Capybara Herding: Feature
+          Testing Tips'
