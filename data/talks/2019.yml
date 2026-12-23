@@ -1,0 +1,579 @@
+---
+january:
+  ruby-golf:
+    title: Ruby Golf!
+    description: |-
+      As is tradition, our first meeting of 2019 will be a slightly different kind of thing.
+      Instead of talks, we'll be pulling all our not-suitable-for-production Ruby tricks out
+      of the bag and playing a few rounds of Ruby Golf!
+
+      For those unfamiliar with this, put your clubs away: code golfing is where you try to
+      solve a programming problem using the fewest possible number of characters. Unlike the
+      rest of the time, we don't care about elegance, we don't care about readability, and we
+      definitely don't care about performance -- make it short, then make it shorter!
+
+      Some quick tips to get you going:
+
+      * Descriptive local variable names? No thanks: `a`, `b`, and `c` will do just fine.
+      * Why use `collect` when you can use `map`?
+      * You may wish to `{` brace `}` yourself, lest you `do` worse in the `end`...
+
+      #### Format
+
+      * Bring your laptop and a recent Ruby version! Anything 2.2 and up should be fine
+      * We think this'll be more fun if you work in teams, so you can pool your ideas --
+        chances are that you know a trick or two that others haven't seen, and vice versa
+      * We will provide a repository of code which you can clone on the day. This will
+        contain tests to give you confidence that your solution works, along with some
+        helpers to count characters fairly across everyone participating
+
+      There are no official prizes, just bragging rights in the pub afterwards. Speaking of...
+    speaker:
+      name: James Adam
+      url: https://lazyatom.com/
+    coverage:
+      - type: code
+        title: The "course" we followed
+        url: https://github.com/lrug/january-2019-code-golf
+      - type: code
+        title: The official scoring app
+        url: https://github.com/lazyatom/golf-scores
+      - type: write-up
+        title: The follow-up post to the mailing list
+        url: https://lists.lrug.org/mailman3/hyperkitty/list/lrug-chat@lists.lrug.org/thread/MUGLWFK3ZJ76U5QEWU62SP6DBLV2KYR4/
+    use_description_as_intro: true
+february:
+  a-different-take-on-validation-using-the-dry-validation-gem:
+    title: A different take on validation using the dry-validation gem
+    description: |-
+      A short introduction to the [dry-validation
+      gem](https://github.com/dry-rb/dry-validation) and whether or not it
+      might be a good fit for your next project. Both the internals of the gem
+      based on a set of predicate logic primitives, and the API surface which
+      uses a schema based declarative approach are different enough from
+      existing alternatives that you should really have it under your radar.
+    speaker:
+      name: Alfredo Motta
+      url: https://twitter.com/mottalrd
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13250-lrug
+        title: 'Skills Matter : London Ruby User Group : A different take on validation
+          using the dry-validation gem'
+    use_name_as_intro: true
+  capybara-architecture-overview:
+    title: Capybara architecture overview
+    description: |-
+      We'll briefly review the implementation of [Capybara's
+      DSL](https://github.com/teamcapybara/capybara) for browser testing.
+    speaker:
+      name: Ben Holmes
+      url: http://benholmes.uk/
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13430-capybara-architecture-overview
+        title: 'Skills Matter : London Ruby User Group : Capybara architecture overview'
+    use_name_as_intro: true
+  automating-infrastructure-tasks-with-the-serverless-framework:
+    title: Automating Infrastructure Tasks with the Serverless Framework
+    description: |-
+      How to leverage serverless tools to help you manage parts of your
+      infrastructure
+    speaker:
+      name: Bernat Rafales
+      url: https://twitter.com/brafales
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13431-automating-infrastructure-tasks-with-the-serverless-framework
+        title: 'Skills Matter : London Ruby User Group : Automating Infrastructure Tasks
+          with the Serverless Framework'
+    use_name_as_intro: true
+  using-rails-with-a-content-distribution-network-cdn:
+    title: Using Rails with a Content Distribution Network (CDN)
+    description: |-
+      What is a CDN? Why use one? What support does Rails provide
+      out-of-the-box and what customisations can you make to do more?
+    speaker:
+      name: Gideon Goldberg
+      url: https://twitter.com/gidsg
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13432-using-rails-with-a-content-distribution-network-cdn
+        title: 'Skills Matter : London Ruby User Group : Using Rails with a Content
+          Distribution Network (CDN)'
+    use_name_as_intro: true
+  a-developer-and-a-designer-getting-along-famously:
+    title: A developer and a designer, getting along famously
+    description: |-
+      A short story about how a developer and a designer can learn to fuel
+      each-other’s ideas and why this matters. When our differences enable us
+      to see things from different perspectives, we can take on bigger and
+      more complex problems. When we collaborate every day, nothing can stop
+      us.
+    speaker:
+      - name: Celia Collins
+        url: https://twitter.com/celiadcollins
+      - name: Boris Divjak
+        url: https://twitter.com/borisdivjak
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13461-a-developer-and-a-designer-getting-along-famously
+        title: 'Skills Matter : London Ruby User Group : A Developer and a Designer,
+          Getting Along Famously'
+    use_name_as_intro: true
+  humans-are-hard:
+    title: Humans are hard
+    description: |-
+      Lessons learned from the past decade of coding, learning to understand
+      and work with people.
+    speaker:
+      name: Matthew Rudy Jacobs
+      url: https://twitter.com/matthewrudy
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13462-humans-are-hard
+        title: 'Skills Matter : London Ruby User Group : Humans Are Hard'
+    use_name_as_intro: true
+  how-to-craft-your-commit-history:
+    title: How to craft your commit history
+    description: |-
+      A talk about the importance of narrating your code changes, with
+      practical tips on using git to edit and reorganise your commits. In this
+      talk you'll learn to resolve merge conflicts peacefully, use `git rebase
+      interactive --autosquash`, refer to your commits using `:/keyword`
+      instead of their SHA, and other exciting things!
+    speaker:
+      name: Tatiana Stantonian
+      url: https://twitter.com/binaryberry
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13463-how-to-craft-your-commit-history
+        title: 'Skills Matter : London Ruby User Group : How to Craft Your Commit History'
+    use_name_as_intro: true
+  using-activerecord-types-for-backwards-compatibility:
+    title: Using ActiveRecord types for backwards compatibility
+    description: |-
+      How the CharlieHR team handled a tricky change by using a custom
+      ActiveRecord type as a temporary backwards compatibility layer between
+      the code and the database.
+    speaker:
+      name: Alex Balhatchet
+      url: https://twitter.com/kaokun
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13493-using-activerecord-types-for-backwards-compatibility
+        title: 'Skills Matter : London Ruby User Group : Using ActiveRecord types for
+          backwards compatibility'
+    use_name_as_intro: true
+march:
+  rspec-level-up:
+    title: "RSpec - Level Up"
+    speaker:
+      name: Jon Rowe
+      url: https://twitter.com/JonRowe
+    description: |-
+      You've been using RSpec for a while, you know how to write tests, but
+      you’re not sure you're getting the most from it. This is a quick run
+      through of some of the lesser known, more advanced features of RSpec.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13574-rspec-level-up
+        title: 'Skills Matter : London Ruby User Group : RSpec - Level Up'
+  education-recruitment-and-technology-what-needs-to-change:
+    title: "Education, Recruitment and Technology: What needs to change?"
+    speaker:
+      name: Melissa Tranfield
+      url: https://twitter.com/MelTranfield
+    description: |-
+      The traditional education system is letting down the next generation by not
+      preparing them for the future of work. Edify is working to change this
+      whilst planning to disrupt the public sector through the innovation of
+      digital policy.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13575-education-recruitment-and-technology-what-needs-to-change
+        title: 'Skills Matter : London Ruby User Group :  Education, Recruitment and Technology:
+          What needs to change?'
+  representations-count:
+    title: "Representations count"
+    speaker:
+      name: Tom Stuart
+      url: https://twitter.com/tomstuart
+    description: |-
+      In your grandparents’ attic you discover a mysterious old computer. You
+      boot it up and discover it runs Ruby, but doesn’t support negative
+      numbers! How can you implement negative numbers in an elegant way? We’ll
+      explore two solutions and discover how important it is to pick the right
+      representation.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13618-representations-count
+        title: 'Skills Matter : London Ruby User Group : Representations count'
+april:
+  improve-confidence-in-your-code-with-mutation-testing:
+    title: "Improve confidence in your code with mutation testing"
+    speaker:
+      name: Rafał Szałański
+      url: https://twitter.com/rafa_szalanski
+    description: |-
+      In this talk I'm going to explain mutation testing and how it helped me be
+      more confident about my Ruby code, and also how to write better Ruby in the
+      future.
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13762-improve-confidence-in-your-code-with-mutation-testing
+        title: 'Skills Matter : London Ruby User Group : Improve confidence in your code
+          with mutation testing '
+  giving-my-enemies-a-voice:
+    title: "Giving my enemies a voice"
+    speaker:
+      name: Shen Sat
+      url: https://twitter.com/shen_sat
+    description: |-
+      I'm remaking a classic boxing video game, with a twist: the narrative is
+      defined through the hopes, dreams and desires of the player's opponents,
+      not the player themselves. I'll be talking about flipping enemy design in
+      games on its head, as well as demoing a key part of my boxing game: the
+      trash-talk engine!
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13763-giving-my-enemies-a-voice
+        title: 'Skills Matter : London Ruby User Group : Giving my enemies a voice'
+may:
+  getting-the-next-generation-into-coding:
+    title: Getting the next generation into coding
+    description: |-
+      In the last few years, I've been involved in teaching coding to people
+      from several walks of life, including children. In this talk, I'll share
+      my thoughts and experiences on teaching children to code.
+    speaker:
+      name: Pablo Brasero Moreno
+      url: https://twitter.com/pablobm
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13254-lrug
+        title: 'Skills Matter : London Ruby User Group : Getting the Next Generation
+          into Coding'
+  monoids:
+    title: Monoids
+    description: |-
+      Mathematics can make you a better person. Well, not really. It can,
+      however, help you think about programming. This talk provides a very
+      quick introduction to a branch of mathematics called 'general algebra'
+      and looks at how it can apply to programming. We then take a real world
+      programming challenge and solve it algebraically, then convert that
+      algebraic solution into working code. By the end you'll be left feeling
+      confused, perhaps a little angry, almost certainly a little bored. But
+      without even noticing anything has changed you'll soon start to look at
+      difficult software problems and see past the superficial complexity to
+      get a better understanding of the underlying structures at play. And
+      you'll be a better person for it.
+    speaker:
+      name: John Cinnamond
+      url: https://twitter.com/jcinnamond
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13928-monoids
+        title: 'Skills Matter : London Ruby User Group : Monoids'
+  writing-more-elegant-queries-with-activerecord:
+    title: Writing more elegant queries with ActiveRecord
+    description: |-
+      So often, the biggest bottleneck to scaling is the database. It's also one of the areas
+      where a little engineering effort goes a long way. This talk exists because I think it is
+      very rewarding to write queries with ActiveRecord that are easily readable and able to
+      scale. We'll walk through some real world examples of refactoring some mingin' ActiveRecord
+      queries, learn optimisation techniques you can put to work right away, and build a deeper
+      knowledge of relational databases.
+    speaker:
+      name: Josh Fleck
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13944-writing-more-elegant-queries-with-activerecord
+        title: 'Skills Matter : London Ruby User Group : Writing more elegant queries
+          with ActiveRecord'
+june:
+  user-first-internationalisation:
+    title: User-First Internationalisation
+    description: |-
+      Expanding a website internationally comes with many challenges; perhaps
+      none more difficult than translating its content. In this talk, we will
+      discuss pros and cons of various tools and techniques that my team have
+      used to tackle this problem in ruby (along with some insight into how
+      this differs for statically typed languages) - with a pragmatic goal of
+      providing the best possible end-user experience at all times.
+    speaker:
+      name: Tom Lord
+      url: https://github.com/tom-lord
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13996-user-first-internationalisation
+        title: 'Skills Matter : London Ruby User Group : User-First Internationalisation'
+  simplify-writing-code-with-deliberate-commits:
+    title: Simplify writing code with deliberate commits
+    description: |-
+      As developers, a key part of our work, is in breaking down large gnarly
+      complex problems into smaller simpler ones. But this is hard and there
+      are many distractions along the way. In this talk I will take you through
+      5 habits to adopt around commiting your code which will help you keep
+      focussed on these smaller simpler problems and make it easier for you to
+      write good code.
+    speaker:
+      name: Joel Chippindale
+      url: https://twitter.com/joelchippindale
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/13255-lrug
+        title: 'Skills Matter : London Ruby User Group : Simplify writing code with
+          deliberate commits'
+  a-practical-guide-for-conducting-efficient-code-reviews:
+    title: A practical guide for conducting efficient code reviews
+    description: |-
+      Do you have code reviews at your daily work? Have you ever found yourself
+      thinking they feel like a tug of war? That writing the code is the easy
+      part of the job? That’s OK, we put so much emphasis in languages,
+      patterns and lines of code that is easy to forget about other (soft)
+      skills that are required every single day. This talk will provide you a
+      few important thoughts to have in mind for a successful and fruitful code
+      review, both in the shoes of the reviewer and the reviewee.
+    speaker:
+      name: Gonçalo Morais
+      url: https://twitter.com/gnclmorais
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14030-a-practical-guide-for-conducting-efficient-code-reviews
+        title: 'Skills Matter : London Ruby User Group :  A practical guide for conducting
+          efficient code reviews'
+july:
+  what-does-a-coconut-and-serverless-have-in-common:
+    title: What does a Coconut and Serverless have in common?
+    description: |-
+      Most developers (probably you) without knowing are already using
+      serverless technologies. We will briefly explore just what it means for
+      something to be serverless and how you can use it to enhance your
+      solutions, so it can be another tool in your toolbox.
+
+      Using AWS and Google Cloud, we will then dive in to demo and examples to
+      show you how to get started and the true potentials of serverless - plus
+      tons of facts about coconuts Until last year the support for Ruby in the
+      world of FAAS was next to non-existent, now that AWS Lambda has
+      officially started supporting Ruby, I want to catch up any Rubyists who
+      are not yet familiar with the technology, so it can be another tool for
+      the toolbox.
+    speaker:
+      name: Denis Sellu
+      url: https://twitter.com/Denis_Sellu
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14150-what-does-a-coconut-and-serverless-have-in-common
+        title: 'Skills Matter : London Ruby User Group : What does a Coconut and Serverless
+          have in common?'
+  small-tech-teams:
+    title: Small Tech Teams
+    description: |-
+      When I read the tech process literature I feel it's very interesting but
+      it's often about quite a different universe from the world of working on
+      small/tiny tech teams (teams with 1-3
+      developers/testers/architects/designers). Does that mean that the
+      processes they talk about are only applicable to larger teams? Or maybe
+      that small tech teams don't have the problems that these processes aim to
+      solve. In this talk I want to start to unpick some of this, with the help
+      of 40+ volunteers (thanks for your survey responses).
+    speaker:
+      name: Tim Diggins
+      url: https://twitter.com/timdiggins
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14142-lrug-july
+        title: 'Skills Matter : London Ruby User Group : Small Tech Teams'
+  automating-aws-infrastructure-for-rails-applications:
+    title: Automating AWS Infrastructure for Rails Applications
+    description: |-
+      In this talk I'll walk you through how to build a Cloud66 clone, a DevOps
+      platform that's gaining ground in the Rails community. Wouldn't it be
+      nice to provide a service with a Github link and have all the AWS
+      infrastructure (EC2 servers, load balancers, databases etc) set up for
+      you whilst you grind your coffee beans. Come to this talk to find out how
+      easy that actually is.
+    speaker:
+      name: Adrian Booth
+      url: https://twitter.com/Adrian1707
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14151-automating-aws-infrastructure-for-rails-applications
+        title: 'Skills Matter : London Ruby User Group : Automating AWS Infrastructure
+          for Rails Applications'
+august:
+  spree-commerce-how-to-run-an-ecommerce-platform:
+    title: 'Spree Commerce: How to run an eCommerce platform?'
+    description: |-
+      Spree Commerce is an open-source eCommerce framework build by developers
+      for developers. For the past 5 years, I have been working alongside the
+      core team of the Spree project. I will be talking about real-life
+      challenges one faces when building eCommerce solutions and how Spree can
+      help overcome them. I will also share with you insight into the future
+      plans regarding the Spree framework.
+    speaker:
+      name: Adam Paca
+      url: https://sparksolutions.co/author/adam/
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14334-spree-commerce-how-to-run-an-ecommerce-platform
+        title: 'Skills Matter : London Ruby User Group : Spree Commerce: How to run
+          an eCommerce platform?'
+  pattern-matching-in-ruby-2-7:
+    title: Pattern matching in ruby 2.7
+    description: |-
+      Pattern matching is on track to be part of the next version of ruby, so
+      let’s take a sneak peak at how it looks and how it compares to other
+      languages implementation of it.
+    speaker:
+      name: Frederick Cheung
+      url: https://twitter.com/fglc2
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14333-title-pattern-matching-in-ruby-2-7
+        title: 'Skills Matter : London Ruby User Group : Pattern matching in ruby 2.7 '
+  reuse-your-governments-code:
+    title: Reuse your government's code
+    description: |-
+      Developers on GOV.UK have been coding in the open for the last 8 years.
+      In this talk we'll talk you through 10 things that you could use, copy
+      or learn from GOV.UK 's public GitHub repos.
+    speaker:
+      name: Tijmen Brommet
+      url: https://twitter.com/tijmenbr
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14335-reuse-your-government-s-code
+        title: 'Skills Matter : London Ruby User Group : Reuse your government''s code'
+september:
+  computer-graphics-for-ruby-developers:
+    title: Computer Graphics for Ruby developers
+    description: |-
+      Computer graphics is a very broad and deep topic. The purpose of
+      this talk is to show that up to a certain point it is not that
+      complicated and you can get interesting looking results without
+      driving yourself mad with insane mathematical equations, integrals,
+      and whatnot.
+    speaker:
+      name: Stepan Khodzhaian
+      url: https://skillsmatter.com/members/mightykho
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14493-computer-graphics-for-ruby-developers
+        title: 'Skills Matter : London Ruby User Group : Computer Graphics for Ruby
+          developers'
+  how-to-say-no-to-salesforce-and-build-your-own-crm:
+    title: How to say no to Salesforce and build your own CRM
+    description: |-
+      In 2016 Rentify decided to ditch Salesforce and build our own CRM tool to
+      help manage our growing portfolio of properties and tenants across
+      London. I'll talk through why we did this, some of the features we've
+      built, and how > we've structured the technology behind it.
+    speaker:
+      name: Edwin Wills
+      url: https://twitter.com/edwinwills
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14494-how-to-say-no-to-salesforce-and-build-your-own-crm
+        title: 'Skills Matter : London Ruby User Group : How to say no to Salesforce
+          and build your own CRM'
+  have-your-sorbet-and-eat-it-too:
+    title: Have your Sorbet and eat it too
+    description: |-
+      A short and sweet introduction to [Sorbet](https://sorbet.org), a type checker
+      for Ruby. Learn how you can use types to write bulletproof code!
+    speaker:
+      name: Ju Liu
+      url: https://twitter.com/arkh4m
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14506-have-your-sorbet-and-eat-it-too
+        title: 'Skills Matter : London Ruby User Group : Have your Sorbet and eat it
+          too'
+october:
+  concurrency-in-crystal:
+    title: Concurrency in Crystal
+    description: |-
+      [Crystal](https://crystal-lang.org) is a Ruby inspired language that
+      offers type safety and a minimal runtime. In this talk we'll look into
+      Crystal's concurrency model ([Communicating Sequential
+      Processes](https://en.m.wikipedia.org/wiki/Communicating_sequential_processes))
+      and how it shapes the way we write concurrent applications.
+    speaker:
+      name: Lorenzo Barasti
+      url: https://twitter.com/lbarasti
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14569-concurrency-in-crystal
+        title: 'Skills Matter : London Ruby User Group : Concurrency in Crystal'
+  how-to-stop-worrying-love-the-spa-and-appreciate-rails:
+    title: How to stop worrying, love the SPA and appreciate Rails.
+    description: |-
+      Some people love them, some people hate them, but single page
+      applications are here to stay, if not take over. Michael suggests there
+      may be greater SPA platform potential to Rails than you think.
+    speaker:
+      name: Michael Nacos
+      url: https://twitter.com/mnacos
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14571-how-to-stop-worrying-love-the-spa-and-appreciate-rails
+        title: 'Skills Matter : London Ruby User Group : How to stop worrying, love
+          the SPA and appreciate Rails'
+  using-software-engineering-practices-to-improve-engineering-management:
+    title: Using software engineering practices to improve engineering management
+    description: |-
+      As an engineering manager, your responsibility is not to build features,
+      but to build systems to support the people building the features. This
+      talk will give some tips on using familiar tools and techniques from
+      your time as a software engineer to help make management easier and more
+      systematic.
+    speaker:
+      name: Nicky Thompson
+      url: https://twitter.com/knotnicky
+    coverage:
+      - type: skillsmatter-video
+        url: https://skillsmatter.com/skillscasts/14586-using-software-engineering-practices-to-improve-engineering-management
+        title: 'Skills Matter : London Ruby User Group : Using software engineering
+          practices to improve engineering management'
+november:
+  call-the-cops:
+    title: 'Call the Cops: Bringing style to a lawless codebase'
+    description: |-
+      Working with legacy codebases can be tricky at the best of times. What can
+      make it worse if there’s no consistency in style. Linters (and Ruby’s RuboCop
+      in particular) can help us write good code going forward – but what about the
+      code that’s already there? There are good ways, and bad, to get RuboCop to
+      help.
+    speaker:
+      name: Scott Matthewman
+      url: https://twitter.com/scottm
+    coverage: []
+  disk-is-fast-memory-is-slow-forget-all-you-think-you-know:
+    title: Disk is fast, memory is slow. Forget all you think you know
+    description: |-
+      Adding metrics to your code should effectively have no impact on performance.
+      When we were recently tasked with doing that in multi-process Ruby servers, we
+      ran into an interesting challenge: could we aggregate our numbers across
+      processes without blowing our target of just one microsecond of overhead? In
+      the process, we found some very counter-intuitive performance results that I'd
+      like to share with you.
+    speaker:
+      name: Daniel Magliola
+      url: https://twitter.com/dmagliola
+      raw: "[Daniel Magliola](https://twitter.com/dmagliola) says:"
+    coverage: []
+december:
+  make-your-system-observable:
+    title: Make Your System Observable
+    description: |-
+      This is what happened when RabbitMQ became more observable. The same
+      benefits apply to your product too. Let me show you why.
+
+      What does it mean for a system to be observable? Why is observability a
+      requirement? How does it make everything better?
+    speaker:
+      name: Gerhard Lazu
+      url: https://twitter.com/gerhardlazu
+    coverage: []
