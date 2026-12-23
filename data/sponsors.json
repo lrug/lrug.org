@@ -272,6 +272,22 @@
     }
   },
   {
+    "name":"Fin",
+    "url":"https://fin.ai/careers",
+    "logo": {
+      "sidebar": {
+        "url": "https://assets.lrug.org/images/fin-logo.svg",
+        "width":"120",
+        "height":"74"
+      },
+      "main":{
+        "url":"https://assets.lrug.org/images/fin-logo.svg",
+        "width":"260",
+        "height":"160"
+      }
+    }
+  },
+  {
     "name":"FreeAgent",
     "url":"http://www.freeagent.com/",
     "logo": {

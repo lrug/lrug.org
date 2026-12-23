@@ -1,0 +1,19 @@
+---
+january:
+  i-would-run-500-specs:
+    title: "I would run 500 specs (and I would skip 500 more)"
+    description: |-
+      At Fin, we’ve always prioritised fast CI and deployments, but keeping CI under five
+      minutes has never been easy. With the ever-increasing volume of code being shipped
+      through agentic development, this has become both harder and far more important.
+
+      In 2024, we built our own test selection engine for our Rails monolith to reduce CI
+      times. What was already an important part of our CI and deployment pipeline has since
+      become a fundamental piece of Fin’s infrastructure.
+
+      I’ll talk about how we built the engine, how we’ve improved it since, and what else
+      we’ve done to enable us to run 50+ hours of tests in under five minutes, over 1,500
+      times a day, without the cost police coming knocking.
+    speaker:
+      name: "Isla H."
+      url: https://www.linkedin.com/in/isla-h/
