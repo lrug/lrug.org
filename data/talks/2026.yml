@@ -418,6 +418,11 @@ december:
 
       In this talk, I will walk through the components of this concept, demonstrate its use in a
       real-world setting, and dive more deeply into its applications, pros, and cons.
+    coverage:
+      - type: video
+        title: "LRUG December 2026 - Denis Defreyne - The Goal Pattern"
+        url: https://assets.lrug.org/videos/2026/december/denis-defreyne-the-goal-pattern-lrug-december-2026.mp4
+
   mosscap-the-impossible-rails-fork:
     title: "Mosscap - the impossible Rails fork"
     speaker:
@@ -442,3 +447,7 @@ december:
       by hundreds of gems and applications, how to change over your own
       application, how we're building a community of contributors, and what the
       future of Mosscap looks like.
+    coverage:
+      - type: video
+        title: "LRUG December 2026 - James Smith - Mosscap: The Impossible Rails Fork"
+        url: https://assets.lrug.org/videos/2026/december/james-smith-mosscap-the-impossible-rails-fork-lrug-december-2026.mp4
