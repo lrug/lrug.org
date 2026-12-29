@@ -5,7 +5,6 @@ module Kramdown
   module Parser
     class LRUGExtendedKramdown < Kramdown::Parser::Kramdown
       cattr_accessor :sponsors
-      cattr_accessor :coverage
 
       def handle_extension(name, opts, body, type, line_no = nil)
         case name
@@ -20,38 +19,9 @@ module Kramdown
               end
           end
           true
-        when "coverage"
-          coverage = render_coverage(opts["year"], opts["month"], opts["talk"])
-          @tree.children << coverage if coverage
-          true
         else
           super
         end
-      end
-
-      def render_coverage(year, month, talk_id)
-        coverage = find_coverage(year, month, talk_id)
-          .reject { |coverage_item| Lrug::Coverage::BAD_COVERAGE.include? coverage_item["type"] }
-
-        return unless coverage.any?
-
-        list = new_block_el(:ol, nil, nil, location: @src.current_line_number)
-        list.attr["class"] = "coverage"
-        coverage.each do |coverage_item|
-          coverage_elem = new_block_el(:li, nil, nil, location: @src.current_line_number)
-          coverage_elem.attr["class"] = "coverage-item #{coverage_item['type']}"
-          link = Element.new(:a, nil, nil, location: @src.current_line_number)
-          link.attr["href"] = coverage_item["url"]
-          link.attr["rel"] = "nofollow"
-          add_text(coverage_item["title"], link)
-          coverage_elem.children << link
-          list.children << coverage_elem
-        end
-        list
-      end
-
-      def find_coverage(year, month, talk_id)
-        self.class.coverage.dig(year, month, talk_id) || []
       end
 
       def render_sponsor(sponsor_name, image_size)
