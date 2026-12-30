@@ -17,3 +17,16 @@ january:
     speaker:
       name: "Isla H."
       url: https://www.linkedin.com/in/isla-h/
+  geneva_drive-what-stepper_motor-did-next:
+    title: "`geneva_drive` - what `stepper_motor` did next"
+    description: |-
+      It’s been 18 months since [`stepper_motor`](https://github.com/stepper-motor/stepper_motor)
+      has been [presented at
+      LRUG](/meetings/2025/august/#steppermotor-effortless-long-running-workflows-for-rails),
+      and it now has a worthy successor- [`geneva_drive`](https://github.com/julik/geneva_drive),
+      successfully running within multiple applications. Let’s revisit durable execution using DAGs
+      and see how you can untangle your unruly sweep background jobs cycles. With nonchalant
+      mentions of both Sidekiq and Mongo, which are now natively supported for durable work!
+    speaker:
+      name: "Julik Tarkhanov"
+      url: "https://blog.julik.nl/"
