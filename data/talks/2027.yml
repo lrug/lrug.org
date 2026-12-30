@@ -30,3 +30,26 @@ january:
     speaker:
       name: "Julik Tarkhanov"
       url: "https://blog.julik.nl/"
+february:
+  would-you-ship-a-file-with-exactly-the-rtight-row-count:
+    title: "Would you ship a file with exactly the right row count?"
+    description: |-
+      It’s five minutes to release and your CSV import has all 12,480 rows. Would you
+      ship it? In this seven-minute demo, we’ll use synthetic data and Ruby’s tally to
+      find 24 duplicate IDs hiding 24 missing ones, then catch a swap that even a
+      perfect ID count misses.
+    speaker:
+      name: "Georgina Radley"
+  did-we-charge-twice-did-the-job-just-run-twice:
+    title: "Did we charge twice, or did the job just run twice?"
+    description: |-
+      A Rails job records a payment in a fake gateway. It stops before marking the order paid.
+      We retry the job and give the audience two clues, the job log and the gateway’s list of
+      charges. Which one answers the question?
+
+      We’ll write a small regression test together, then give a fresh coding assistant the
+      handoff and see whether it points to the right evidence. No live payments, accounts or
+      prior Rails experience needed.
+    speaker:
+      name: "Ahmad-Othman Adi"
+      url: "https://github.com/OthmanAdi"
