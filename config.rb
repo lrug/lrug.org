@@ -9,15 +9,8 @@ meeting_years = Dir["source/meetings/*"].each.with_object([]) do |meeting_child,
 end
 set :years, meeting_years.sort
 
-# get our kramdown `{::blah}` extensions
-require "lib/lrug_extended_kramdown"
-# we have to refer to this via `@app` as otherwise it ends up being a
-# Middleman::CoreExtensions::Collections::LazyCollectorStep instead
-# of the actual data we want.
-Kramdown::Parser::LRUGExtendedKramdown.sponsors = @app.data.sponsors
-Kramdown::Parser::LRUGExtendedKramdown.coverage = @app.data.coverage
 set :markdown_engine, :kramdown
-set :markdown, smartypants: true, input: "LRUGExtendedKramdown"
+set :markdown, smartypants: true
 
 # get our kramdown renderer extensions
 # NOTE: this just extends the default middleman kramdown renderer because

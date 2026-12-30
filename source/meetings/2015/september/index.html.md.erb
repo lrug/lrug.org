@@ -17,10 +17,10 @@ parts:
   sponsors:
     :content: |
       ##### Tickets
-      {::sponsor name="All Your Base" /}
+      <%= sponsor_logo('All Your Base') %>
 
       ##### Tickets & Drinks
-      {::sponsor name="Braintree Payments" /}
+      <%= sponsor_logo('Braintree Payments') %>
     :render_as: .md
 status: Published
 hosted_by:
@@ -36,48 +36,17 @@ We're back with our usual hosts, [Skills Matter](http://www.skillsmatter.com), b
 
 ## Agenda
 
-### A pull request slackbot : the seal
-
-[Tatiana Soukiassian](https://twitter.com/binaryberry) says:
-
-> As part of my 20% project at GDS, I developed a Slackbot that reminds
-> developers of their team's pull requests that are awaiting review. I
-> will talk about why and how [the seal](https://github.com/binaryberry/seal/)
-> was built, and what I learned from building it.
-
-{::coverage year="2015" month="september" talk="a-pull-request-slackbot-the-seal" /}
-
-### Containers Patterns for Rails
-
-[Jairo Diaz](https://twitter.com/codescrum) says:
-
-> In this talk we explore how to use docker containers to run ruby on
-> rails applications.  Rails applications usually require several
-> different components such as Nginx, Redis, MySQL, Mongo and background
-> jobs. We will show how to set up and manage the configuration of these
-> elements.
-
-{::coverage year="2015" month="september" talk="containers-patterns-for-rails" /}
-
-### Learning through blameless reviews
-
-[Joel Chippindale](https://twitter.com/joelchippindale) says:
-
-> In this talk I will outline some of the ways that teams react to the
-> mistakes they make and how blameless reviews can help teams learn from
-> these mistakes
-
-{::coverage year="2015" month="september" talk="learning-through-blameless-reviews" /}
+<%= render_talks %>
 
 ### Ticket Giveaway #1
 
-{::sponsor name="All Your Base" size="main" /}
+<%= sponsor_logo('All Your Base', size: 'main') %>
 
 The organisers of [All Your Base](http://allyourbaseconf.com/2015/), a data and databases conference in London on 13th November, have provided free tickets for 5 lucky LRUG memebers and a 15% discount code for everyone else.  The tickets will be raffled off on our [mailing list](/mailing-list) with the winners contacted on Friday 4th September.  Thanks [All Your Base](http://allyourbaseconf.com/2015/) organisers!
 
 ### Ticket Giveaway #2
 
-{::sponsor name="Braintree Payments" size="main" /}
+<%= sponsor_logo('Braintree Payments', size: 'main') %>
 
 The nice folk at [Braintree Payments](http://braintreepayments.com/) got in touch to provide us with two 1-day passes for [FOWA London 2015](https://www.google.com/url?q=https://futureofwebapps.com/london-2015/&sa=D&usg=AFQjCNFk7OQF0n8x7h7KsPZ4NqZEvJtDXw), a web and frontend conference in London on 5-7th October.  They also provided a 20% discount code for those too unlucky to win one of the passes.  The tickets will be raffled off on our [mailing list](/mailing-list) with the winners contacted on Monday 14th September.  Thanks [Braintree Payments](http://braintreepayments.com/)!
 
@@ -89,7 +58,7 @@ After the talks we continue the meeting at a nearby pub.  We're still trying out
 
 Our talks should end at about 8pm, so if you are unable to attend those you can still join us afterwards in the pub.
 
-{::sponsor name="Braintree Payments" size="main" /}
+<%= sponsor_logo('Braintree Payments', size: 'main') %>
 
 Not content with providing the tickets for FOWA, the extremely nice folk at [Braintree Payments](http://braintreepayments.com/) have also arranged to put some money behind the bar after the meeting.  Thanks again [Braintree Payments](http://braintreepayments.com/)!
 
